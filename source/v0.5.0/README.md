@@ -1,0 +1,7 @@
+# Retro Relay Online 0.5.0 integration preview
+
+Builds on v0.4.0. Mail now opens from the Mail hub in a dedicated in-memory browser profile with loopback-only navigation and request filtering, and repeated clicks are guarded. This embeds the existing Mail preview interface; it does not implement new SMTP/IMAP, accounts or attachments independently. The original mail server must honor RR_HOST=127.0.0.1 and RR_PORT=8899. Do not use sensitive data until the original server is reviewed. Existing mail records are not copied.
+
+Gaming and Anime hubs and original executable adapters remain available. Diagnostics report local OS, CPU threads and NVIDIA information if available. Performance profiles are advisory session preferences, not resource limits. External-browser fallback is user-confirmed and disabled for private/mail tabs. The shutdown path explicitly disposes browser tabs before profiles; the fix requires Windows GUI verification. No WebGPU or codec support is guaranteed.
+
+Run Install.ps1 on Windows with Python 3.12 and original applications at the configured paths. It creates a separate timestamped installation and runs 14 unit tests. Source package contains no runtime profiles, credentials, mail records, or binaries. Windows GUI, live mail operation, multimedia compatibility and shutdown still require testing. Original applications are not overwritten. Do not publish installed runtime folders. Full source-level fusion remains pending.
