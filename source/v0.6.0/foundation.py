@@ -1,5 +1,6 @@
-"""Local workspace preferences, not authenticated accounts or credential storage."""
+﻿"""Local workspace preferences, not authenticated accounts or credential storage."""
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 from uuid import uuid4
 from diagnostics import PROFILES
@@ -18,7 +19,7 @@ class Foundation:
         return self.db.execute('SELECT id,name FROM profiles ORDER BY name').fetchall()
     def create(self,name):
         name=name.strip()
-        if not name or len(name)>60 or any(ord(c)<32 for c in name): raise ValueError('Choose a name of 1–60 printable characters')
+        if not name or len(name)>60 or any(ord(c)<32 for c in name): raise ValueError('Choose a name of 1â€“60 printable characters')
         ident=uuid4().hex
         try:
             with self.db: self.db.execute('INSERT INTO profiles VALUES (?,?)',(ident,name))
@@ -42,6 +43,7 @@ class Foundation:
     def backup(self,folder):
         folder=Path(folder); folder.mkdir(parents=True,exist_ok=True)
         target=folder/f'preferences-{uuid4().hex}.sqlite'
-        with sqlite3.connect(target) as dest: self.db.backup(dest)
+        with closing(sqlite3.connect(target)) as dest: self.db.backup(dest)
         return target
     def close(self): self.db.close()
+

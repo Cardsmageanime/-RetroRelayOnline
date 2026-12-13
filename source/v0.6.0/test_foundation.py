@@ -1,4 +1,5 @@
-import tempfile, unittest, sqlite3
+﻿import tempfile, unittest, sqlite3
+from contextlib import closing
 from pathlib import Path
 from foundation import Foundation
 class FoundationTests(unittest.TestCase):
@@ -21,4 +22,5 @@ class FoundationTests(unittest.TestCase):
         finally: other.close()
     def test_backup(self):
         self.f.set('default','home','Gaming'); target=self.f.backup(Path(self.tmp.name)/'backups')
-        with sqlite3.connect(target) as db: self.assertEqual(db.execute('SELECT value FROM preferences').fetchone()[0],'Gaming')
+        with closing(sqlite3.connect(target)) as db: self.assertEqual(db.execute('SELECT value FROM preferences').fetchone()[0],'Gaming')
+
