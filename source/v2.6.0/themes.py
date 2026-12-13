@@ -1,0 +1,26 @@
+"""Free built-in palettes and bounded local wallpaper data."""
+import base64
+from pathlib import Path
+PALETTES = {
+    'Relay Midnight': ('#101827','#e6efff','#263b60','#405e91'),
+    'Gaming Neon': ('#10101d','#f2f2ff','#352453','#7949a8'),
+    'Anime Sakura': ('#301e36','#fff0f7','#603456','#a34f78'),
+    'Ocean Mail': ('#10282c','#e4fffa','#1c4a50','#287780'),
+    'Anime Twilight': ('#16152e','#f7e9ff','#42365f','#7955a0'),
+    'Anime Sky': ('#172b44','#e9f7ff','#284d70','#397fac'),
+    'Arcade Ember': ('#241820','#fff2e4','#63372e','#aa593b'),
+    'Light Studio': ('#e8edf5','#17253d','#d3deee','#b2c7e6'),
+}
+def palette(name):
+    return PALETTES.get(name, PALETTES['Relay Midnight'])
+def stylesheet(name):
+    bg, fg, panel, hover = palette(name)
+    return f'QWidget{{background:{bg};color:{fg};font:14px "Segoe UI"}} QPushButton{{background:{panel};border:0;border-radius:6px;padding:8px}} QPushButton:hover{{background:{hover}}} QLineEdit{{background:{panel};padding:8px;border:1px solid {hover};border-radius:6px}} QTabBar::tab{{padding:9px;background:{panel}}} QTabBar::tab:selected{{background:{hover}}}'
+def wallpaper_data(path):
+    with Path(path).open('rb') as file:
+        data=file.read(512*1024+1)
+    if len(data)>512*1024: raise ValueError('Wallpaper exceeds 512 KiB')
+    if data.startswith(b'\x89PNG\r\n\x1a\n'): mime='png'
+    elif data.startswith(b'\xff\xd8\xff'): mime='jpeg'
+    else: raise ValueError('Choose a PNG or JPEG image')
+    return 'data:image/'+mime+';base64,'+base64.b64encode(data).decode('ascii')
