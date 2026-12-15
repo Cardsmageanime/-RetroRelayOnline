@@ -20,3 +20,7 @@ No credentials, private mail, personal browser profiles or unreviewed proprietar
 ## Project history and roadmaps
 
 [Unified historical archive](docs/PROJECT_HISTORY_ARCHIVE.md) — original project histories, roadmaps and release notes in one place.
+
+## Infinity Classic Gold add-ons
+
+[Visual add-on, icon pack and compilation status](docs/INFINITY_ADDONS.md). Windows compilation and graphical startup verified; source add-on publication pending. Final version unchanged.
