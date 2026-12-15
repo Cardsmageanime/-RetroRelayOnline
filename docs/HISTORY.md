@@ -9,3 +9,8 @@
 - December 13, 2026: roadmap extended to v200.0 Infinity Edition, with a combined 200,000-line cap.
 
 This is a retrospective documentation history, not reconstructed original Git commits. Original repositories retain their own histories. Source archives are not included in this documentation-only bootstrap.
+
+
+## Consolidated original project history
+
+[Unified historical archive](PROJECT_HISTORY_ARCHIVE.md) preserves the original RetroRelay, Gaming Browser and Anime Browser documentation, with Mail history pending source availability.

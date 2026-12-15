@@ -75,3 +75,8 @@
 - v198.0: Cross-platform testing
 - v199.0: Release candidate and installer validation
 - v200.0: Infinity Edition
+
+
+## Historical roadmap archive
+
+[All original project histories and roadmaps](PROJECT_HISTORY_ARCHIVE.md). Earlier plans are historical records; Infinity 200.0 is the final designated version.

@@ -16,3 +16,7 @@ The final visual direction preserves the classic Retro Relay toolbar and categor
 [Consolidation status](docs/CONSOLIDATION.md) | [Original browser documentation](docs/legacy-browser/README.md) | [Development history](docs/VERSION_HISTORY.md)
 
 No credentials, private mail, personal browser profiles or unreviewed proprietary assets should be committed.
+
+## Project history and roadmaps
+
+[Unified historical archive](docs/PROJECT_HISTORY_ARCHIVE.md) — original project histories, roadmaps and release notes in one place.
