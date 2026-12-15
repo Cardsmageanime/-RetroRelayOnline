@@ -1,7 +1,18 @@
-# Retro Relay Online
+# Retro Relay Online — Infinity Edition
 
-A planned unified desktop application combining the Retro Relay Gaming Browser, Anime Browser and Mail server/client. Free core features and themes; Windows first, other platforms planned. Retro Relay AI DJ remains separate.
+**Final designated version: 200.0.** One unified application combining the Retro Relay gaming browser, anime browser, mail and Retro Relay Online core. Android is a requested platform target; no Android build has been verified here.
 
-**Status:** v0.3 preview prepared; full integration and Windows validation pending. v200.0 is a roadmap target, not a released build. Maximum combined first-party source: 200,000 lines; no padding.
+## Current availability
+The Windows Infinity integration preview passed 193 automated tests according to the owner's installation log. This repository currently contains historical source through Vanguard 4.6; Infinity source publication and the complete original component source import remain pending. This is not a claim of production readiness.
 
-See [project history](docs/HISTORY.md), [roadmap](docs/ROADMAP.md) and [release policy](docs/RELEASE.md).
+## Unified product
+- Gaming: browser, game discovery, streaming, stores and customization.
+- Anime: anime discovery, studios, publishers and themes.
+- Mail: integrated client and mail components.
+- Online core: shared browser shell, security, performance and workspace management.
+
+The final visual direction preserves the classic Retro Relay toolbar and categorized sidebar, with refined typography, icons, spacing and unified theme styling. Version 200.0 remains unchanged.
+
+[Consolidation status](docs/CONSOLIDATION.md) | [Original browser documentation](docs/legacy-browser/README.md) | [Development history](docs/VERSION_HISTORY.md)
+
+No credentials, private mail, personal browser profiles or unreviewed proprietary assets should be committed.
