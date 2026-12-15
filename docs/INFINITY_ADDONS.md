@@ -12,7 +12,7 @@ The browser retains its original warm brown/gold identity, with categorized side
 
 ## Source package inventory
 
-The following original ZIPs have been verified locally. Their source publication is pending until the owner runs the source-only publication script; these hashes do not claim that the archives are currently hosted on GitHub.
+The following original ZIPs have been verified locally. Original source archives and extracted files are preserved under [addons](../addons/).
 
 - `RetroRelayOnline_Infinity_VisualAddon.zip` — SHA-256 `9e75704286662870ec46e5b3700da47c2a53caef946b1ff9fd5ff647d916cbcc`
 - `RetroRelayOnline_Infinity_IconPack.zip` — SHA-256 `fdd20df127ccf70d1fbff0c1b1cf95c81b32daa9e518f1c73ee807658734e93a`
@@ -23,3 +23,9 @@ The following original ZIPs have been verified locally. Their source publication
 Owner compilation log: 206 tests in 65.396 seconds; successful PyInstaller 6.22.3 build on Python 3.12.10. EXE SHA-256: `BA7164655D2005488724D989AFC0617183BDB023558407363DCE3FD9FC12044C`. Graphical startup verified in screenshot. One missing Qt QML plugin warning; button-by-button and independent installation testing remain outstanding.
 
 The current EXE is unsigned and requires original local gaming, anime and mail components. It is not a standalone public distribution. Never publish sources.json, runtime data, private mail, credentials or local profiles. The AI DJ project is excluded.
+
+## Published source packages
+
+- [Classic Gold](../addons/ClassicGold/)
+- [Icon Pack](../addons/IconPack/)
+- [Compile Kit](../addons/CompileKit/)

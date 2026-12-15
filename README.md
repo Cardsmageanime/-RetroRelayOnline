@@ -23,4 +23,4 @@ No credentials, private mail, personal browser profiles or unreviewed proprietar
 
 ## Infinity Classic Gold add-ons
 
-[Visual add-on, icon pack and compilation status](docs/INFINITY_ADDONS.md). Windows compilation and graphical startup verified; source add-on publication pending. Final version unchanged.
+[Visual add-on, icon pack and compilation status](docs/INFINITY_ADDONS.md). Windows compilation and graphical startup verified; [source add-ons](addons/) published. Final version unchanged.

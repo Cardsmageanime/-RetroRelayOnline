@@ -1,0 +1,250 @@
+{
+  "format": "rr-source-1",
+  "version": "200.0.0",
+  "files": {
+    ".gitattributes": {
+      "size": 14,
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+    },
+    "Build-Executable.ps1": {
+      "size": 982,
+      "sha256": "9a182868910a08dd3be7e64ee511a95df6b73bfe699d972b1cac8da1f1c2d5bd"
+    },
+    "Install.ps1": {
+      "size": 3202,
+      "sha256": "4f1e5f155aab0e9aec6c69e99dba90dcaf6798e872203f1448c59c2ee2f39fb0"
+    },
+    "Publish.ps1": {
+      "size": 2732,
+      "sha256": "a9dd4cfdb919d9ce792ff18fa8e1493ebe165f0d1982ac018d3c87fcabb476f6"
+    },
+    "README.md": {
+      "size": 17820,
+      "sha256": "47b24fcc6eac2bef1f8782882026aa837e1095be64ea57d5e107dc83649f563b"
+    },
+    "Start.ps1": {
+      "size": 230,
+      "sha256": "ac9d48bbb16e33be049bd722d907169efec5c4635b77b1807b241fafcc898a7c"
+    },
+    "VERSION": {
+      "size": 8,
+      "sha256": "ed32bd3de4eac2e82bcd4aa7f82adcab34fbaad5a5f547f0a13c5cbaecebb43b"
+    },
+    "ascension.py": {
+      "size": 4278,
+      "sha256": "d3f526926fe6fec9bd0e7e084ac9e5cd2e9c6ada3c2fad26f42552fa3762961c"
+    },
+    "ascension_ui.py": {
+      "size": 5386,
+      "sha256": "d15bbc8a556f2a5b5f97c7346add722b4df4172c82b6f1e50ad9a4875d0dbebd"
+    },
+    "core.py": {
+      "size": 1782,
+      "sha256": "893c92c97bd43f1c78159b39ed428ced777a291a3b65b0e4d3225b392e0324ab"
+    },
+    "diagnostics.py": {
+      "size": 940,
+      "sha256": "2ef22f880219dbf9e579a8a7d9dac90e6a80cd19d32cec322bafa818d81e76b1"
+    },
+    "eternity.py": {
+      "size": 7179,
+      "sha256": "87518f6a2c0d68cabff87c82ffa0b4c1c127eec22c336e49d49e77dfddb8326c"
+    },
+    "eternity_ui.py": {
+      "size": 4071,
+      "sha256": "66aa71dac58486fa2b1d37238b7b9f79fa11219df85b799a06661da24dccac8b"
+    },
+    "evolution.py": {
+      "size": 3145,
+      "sha256": "268336213f92664841368acaba018c76a557de33f2568c09e62f019fc6074b37"
+    },
+    "evolution_ui.py": {
+      "size": 3787,
+      "sha256": "2dadcac13eb4b2ba518fc14c66bfd56b88ec601e711c936b4a47c41a485c622d"
+    },
+    "foundation.py": {
+      "size": 3529,
+      "sha256": "2860dac1eec3a63688401dc2204cb76d76ea5de2a14e73f14eb95cb5bac14749"
+    },
+    "fusion.py": {
+      "size": 4855,
+      "sha256": "10064dc3a5983bd82d5d8c4bd804810fc30ac5d146a1f6a06681e5704cc58446"
+    },
+    "fusion_ui.py": {
+      "size": 5680,
+      "sha256": "de8e83018efc92d5f0f7d831a341ee648644ab8e576c08a5b3b2e42a6b537a8e"
+    },
+    "genesis.py": {
+      "size": 3979,
+      "sha256": "7f8bf57d51e4a09dfadb688ea3823e0e6f3871e9dc5c2863acbdc4391d1fc0d2"
+    },
+    "genesis_ui.py": {
+      "size": 3645,
+      "sha256": "cf0fc92a16184f1960a8948627ac9fe2bc3801d3322d3c812762ba49fe0c3455"
+    },
+    "horizon.py": {
+      "size": 2360,
+      "sha256": "f6ac5f9c51ab6ede52a9eec400824624a31f730b024a17d9916e2de1c27e5874"
+    },
+    "horizon_ui.py": {
+      "size": 3837,
+      "sha256": "de9c293762621979d5ec4e245b899c5c7551e7149c683a3afcd3303b6553680d"
+    },
+    "infinity.py": {
+      "size": 3587,
+      "sha256": "d2b10a7191c34ff00996c57dd2df17fac51f36c1ad5c26541a2646a5a8c7a43c"
+    },
+    "infinity_ui.py": {
+      "size": 2582,
+      "sha256": "1489314424f92b1724eeadeb283b4fc84176f439486461c522e127dc5049759e"
+    },
+    "integration.py": {
+      "size": 2162,
+      "sha256": "fad000a139e46f6363dac0784ad5a456c823de10fe1fb5fdcbbc1f98fe3fd472"
+    },
+    "mail_policy.py": {
+      "size": 333,
+      "sha256": "4e102ac334166fe5be8505acbc02081e9f93888fa73924e60e2b420afc4b2b10"
+    },
+    "main.py": {
+      "size": 22846,
+      "sha256": "2be392dae357fd0e8b0a3736366e42f3a78aebee8c3227824b47d0e0da06cd93"
+    },
+    "nexus.py": {
+      "size": 4842,
+      "sha256": "05ca0d186bb8829cdddfb12144298d1b57a87c85b374e158b854613072281e43"
+    },
+    "nexus_ui.py": {
+      "size": 5970,
+      "sha256": "f0552f728b200493f65896ef3c58defe017fe0e6aef9f83425762dd9dda6f501"
+    },
+    "performance.py": {
+      "size": 187,
+      "sha256": "a57aa6dd68bf9e8b439b5ec55d750ffa4bacb593d9290c6063d96efb218c7333"
+    },
+    "phoenix.py": {
+      "size": 3311,
+      "sha256": "64470ed3eb2519556ee4c954dc5d19f53b8ab21aeb15a5fc913b6aa31896d034"
+    },
+    "phoenix_ui.py": {
+      "size": 4029,
+      "sha256": "e6dd50cc66bee81a2943fefc5aab9741329ee48f5885804ec50ea7c26484a341"
+    },
+    "privacy.py": {
+      "size": 922,
+      "sha256": "0ab76497015fd124d350aed3c7d9e3c783c2865011c2745b67b9a177631c1f94"
+    },
+    "quantum.py": {
+      "size": 4330,
+      "sha256": "f3b3b71596d47cf6a72dbfc3b0015446b0064a4c6cfce1a3887caa10151647cf"
+    },
+    "quantum_ui.py": {
+      "size": 4330,
+      "sha256": "3503fcdec8edead637614ea0579eaf63281d7d20fd7b0316b83e2bdab932defc"
+    },
+    "requirements.txt": {
+      "size": 48,
+      "sha256": "2c66d660ee8eb9167616f56dda1d0bf5e13530551bcca68553a5f55c0c4d2c2a"
+    },
+    "sentinel.py": {
+      "size": 3164,
+      "sha256": "aa157f8ed40cd123dfb0637b57a3805b2fb73f7e51c79346d5007980faf1fcca"
+    },
+    "sentinel_ui.py": {
+      "size": 3232,
+      "sha256": "5a1d6deb65fb65aa5ab9bd8d8dda06b776feec085e9c833633c96de31160b18e"
+    },
+    "test_ascension.py": {
+      "size": 2926,
+      "sha256": "83dcbfb05f316bb38fd4390407aba2ae35cc35c506f8b4fff701847d84ffcb3e"
+    },
+    "test_core.py": {
+      "size": 868,
+      "sha256": "094480df037eb85a6451c2de56764c88873ce322bb72f2d490538389dfe857a3"
+    },
+    "test_cycle.py": {
+      "size": 2004,
+      "sha256": "cccca3347169c85eaee6f1f37668d66510c4c3a24b1f4e0bffbef25a8d706d58"
+    },
+    "test_eternity.py": {
+      "size": 4075,
+      "sha256": "db86e9296ef6ed06c72072e759a853d8f23534241f9a2dde8b944519249e6080"
+    },
+    "test_evolution.py": {
+      "size": 3277,
+      "sha256": "6a2a7ddd0b2e7b37a10235d62db1aec9596cb16a50716347269ac575ea30388f"
+    },
+    "test_foundation.py": {
+      "size": 1528,
+      "sha256": "0cc8c20ff6cb64fb15d5c514283ae23268f7ab2634fbf8d3830d544d1259981d"
+    },
+    "test_fusion.py": {
+      "size": 2710,
+      "sha256": "5777e77e6e48524b236337da63c89dae8fc18e4872819f59ddc053e0c8cdd3ce"
+    },
+    "test_genesis.py": {
+      "size": 3554,
+      "sha256": "54aa579a4ce8292a7397945995d81ad3de225dca69a577dfa3b00fd09074ada3"
+    },
+    "test_horizon.py": {
+      "size": 3146,
+      "sha256": "cadcd0ccabc2572caa2eeddb624d8f7e3c3f7cb1deb9f6602b9513568f230d9b"
+    },
+    "test_infinity.py": {
+      "size": 2613,
+      "sha256": "79e02344c5364f4bcd54b2f2ee9d257f441ef9f57b363d1279e9a3ca1f888c80"
+    },
+    "test_integration.py": {
+      "size": 1111,
+      "sha256": "4a2e5159b9968111d9efb1fae3f48a69e441b789e32e3668f06958191f701b36"
+    },
+    "test_mail_policy.py": {
+      "size": 623,
+      "sha256": "5868e95e31c9a5e4e68270c205e98b6ed06acd67521f9c8af89579b60a2ed943"
+    },
+    "test_nexus.py": {
+      "size": 3714,
+      "sha256": "afd42a325915b7f7e4d15ec36b2d90e3890451d230c0b96b9111e379672e18ea"
+    },
+    "test_phoenix.py": {
+      "size": 3728,
+      "sha256": "99ac11594b116d69e4193384643f2f7dd881170b85ede47aa3ba0e1c9db58d3a"
+    },
+    "test_quantum.py": {
+      "size": 3827,
+      "sha256": "d6405b83ab8430090dadc560df764a159d21d1ddf3febff8ebdf09ef891a9746"
+    },
+    "test_sentinel.py": {
+      "size": 2702,
+      "sha256": "c6037f8aa8ec7a15da3743373047c8951c21d88ead25a383bda28b520f5b1439"
+    },
+    "test_titan.py": {
+      "size": 3484,
+      "sha256": "eba4f289d9699140a6d741fd6d73f15223203102f666256ccb2a084ff9e9c98a"
+    },
+    "test_vanguard.py": {
+      "size": 3507,
+      "sha256": "227fa060617ac059c6573501b150efec9406bc0e78fe47f365549bf8709b6aef"
+    },
+    "themes.py": {
+      "size": 2579,
+      "sha256": "8899490efebe5a75f37c1770a9019f88fbb263fb92d51287cf543036460e3b67"
+    },
+    "titan.py": {
+      "size": 6680,
+      "sha256": "980cf8e22a81fe9aaaa8068f4d03848670b2ada611eaa3b38df7c1f541247b89"
+    },
+    "titan_ui.py": {
+      "size": 4837,
+      "sha256": "d434107be031eebff7a8ce41cb5990a3e89020e7c62d3c9c1f08d51e6309aba6"
+    },
+    "vanguard.py": {
+      "size": 3489,
+      "sha256": "cc1b18cf222fa3f038ecd76dfa7d5f2d0beb6f65579b5412fc5214f9fc4c0008"
+    },
+    "vanguard_ui.py": {
+      "size": 3941,
+      "sha256": "3131d54d083b559affe9644e2d4c42d20e50d75ecaa7b4bef50995fa81512c55"
+    }
+  }
+}
