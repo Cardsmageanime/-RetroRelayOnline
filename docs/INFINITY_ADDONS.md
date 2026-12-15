@@ -29,3 +29,7 @@ The current EXE is unsigned and requires original local gaming, anime and mail c
 - [Classic Gold](../addons/ClassicGold/)
 - [Icon Pack](../addons/IconPack/)
 - [Compile Kit](../addons/CompileKit/)
+
+## Inno Setup compiler update
+
+[Installer source and build instructions](../addons/InnoSetup/README.md) are published separately. Actual installer compilation and testing remain pending. The personal installer must not be publicly distributed.
