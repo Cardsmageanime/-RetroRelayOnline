@@ -1,6 +1,6 @@
 # Retro Relay Online — Infinity Edition
 
-**Final designated version: 200.0.** One unified application combining the Retro Relay gaming browser, anime browser, mail and Retro Relay Online core. Android is a requested platform target; no Android build has been verified here.
+**Final designated version: 200.0.** One unified application combining the Retro Relay gaming browser, anime browser, mail and Retro Relay Online core.
 
 ## Current availability
 The Windows Infinity integration preview passed 193 automated tests according to the owner's installation log. This repository currently contains historical source through Vanguard 4.6; Infinity source publication and the complete original component source import remain pending. This is not a claim of production readiness.
