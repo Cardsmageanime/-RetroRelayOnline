@@ -1,0 +1,48 @@
+# Python cache / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Local builds and packaged installers
+build/
+dist/
+setup_output/
+test_temp/
+*.exe
+*.dll
+*.pyd
+*.msi
+*.zip
+*.7z
+*.rar
+*.log
+# Browser data and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*token*
+*secret*
+*credential*
+*password*
+*.sqlite
+*.sqlite3
+*.db
+*.cookies
+*.cookie
+profiles/
+profile/
+User Data/
+userdata/
+GPUCache/
+Cache/
+# IDE and local scratch
+.idea/
+.vscode/
+*.bak
+*.tmp
